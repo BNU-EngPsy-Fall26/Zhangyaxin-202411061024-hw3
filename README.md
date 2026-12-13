@@ -2,7 +2,7 @@
 
 一个面向工程心理学初学者的对话式学习助手。它会把检测理论讲成人话，回答末尾标出文献出处；对不存在的研究、越界请求和代写要求会明确拒绝。
 
-> 在线地址：https://bnu-engpsy-fall26.github.io/Zhangyaxin-202411061024-hw3/（GitHub Pages，启用后生效）
+> 在线地址：https://bnu-engpsy-fall26.github.io/Zhangyaxin-202411061024-hw3/（GitHub Pages，已上线）
 > 仓库：https://github.com/BNU-EngPsy-Fall26/Zhangyaxin-202411061024-hw3
 > 项目码：3GV2V4（公开）
 
